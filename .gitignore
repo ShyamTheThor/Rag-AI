@@ -1,0 +1,8 @@
+audios/
+jsons/
+unused/
+videos/
+prompt.txt
+embeddings.joblib
+response.txt
+tempCodeRunner
